@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+
+{% block title %}Sobre Nós - Clube de Vôlei{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-12">
+        <h1 class="display-4 mb-4">🏐 Sobre o Clube de Vôlei</h1>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-lg-8">
+        <h2 class="mb-3">Nossa História</h2>
+        <p>
+            Fundado em 2010, o Clube de Vôlei iniciou sua jornada com o objetivo de democratizar o acesso ao vôlei
+            e desenvolver atletas de qualidade. Ao longo dos anos, crescemos significativamente, conquistando
+            diversos títulos em campeonatos regionais e estaduais.
+        </p>
+        <p>
+            Com dedicação e compromisso, nos tornamos referência no vôlei da região, sendo reconhecidos pela formação
+            de talentos, qualidade técnica e excelência na gestão do clube.
+        </p>
+
+        <h2 class="mt-5 mb-3">Nossa Equipe Técnica</h2>
+        <p>
+            Contamos com treinadores experientes, certificados internacionalmente, e apaixonados pelo vôlei.
+            Cada membro da nossa equipe técnica traz experiência em competições de alto nível e dedicação
+            para o desenvolvimento integral dos nossos atletas.
+        </p>
+
+        <h2 class="mt-5 mb-3">Nossos Programas</h2>
+        <ul class="list-group mb-4">
+            <li class="list-group-item"><strong>Iniciação Infantil:</strong> Crianças de 8-10 anos aprendendo os fundamentos</li>
+            <li class="list-group-item"><strong>Categoria Mirim:</strong> Desenvolvimento técnico para jovens de 11-12 anos</li>
+            <li class="list-group-item"><strong>Categoria Infanto:</strong> Preparação competitiva para adolescentes</li>
+            <li class="list-group-item"><strong>Categoria Juvenil:</strong> Treinamento de alto desempenho</li>
+            <li class="list-group-item"><strong>Vôlei Adulto:</strong> Programas para maiores de idade e recreativo</li>
+        </ul>
+
+        <h2 class="mb-3">Contato</h2>
+        <div class="card">
+            <div class="card-body">
+                <p><strong>Email:</strong> contato@clubevolei.com.br</p>
+                <p><strong>Telefone:</strong> (11) 3000-0000</p>
+                <p><strong>Endereço:</strong> Rua do Esporte, 456 - São Paulo, SP</p>
+                <p><strong>Horário de Funcionamento:</strong> Segunda a Sexta, das 14h às 22h | Sábado: 9h às 18h</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card mb-4">
+            <div class="card-body text-center">
+                <h5 class="card-title">Reconhecimento</h5>
+                <p class="card-text">
+                    Somos filiados à Confederação Brasileira de Voleibol (CBV) e reconhecidos pela Federação Paulista.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Estatísticas</h5>
+                <p class="card-text">
+                    <strong>15+</strong> anos de tradição<br>
+                    <strong>200+</strong> atletas ativos<br>
+                    <strong>20+</strong> títulos conquistados<br>
+                    <strong>30+</strong> técnicos e colaboradores
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-lg-12 text-center">
+        <a href="{% url 'index' %}" class="btn btn-primary btn-lg">Voltar à Página Inicial</a>
+    </div>
+</div>
+{% endblock %}

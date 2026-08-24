@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block title %}Página Inicial - Clube de Vôlei{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-12">
+        <h1 class="display-4 mb-4">🏐 Bem-vindo ao Clube de Vôlei </h1>
+        <p class="lead">
+            Somos um clube dedicado a desenvolver talentos, promover o vôlei e proporcionar excelentes experiências aos nossos membros.
+        </p>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Missão</h5>
+                <p class="card-text">
+                    Desenvolver atletas de alto desempenho e promover o vôlei como ferramenta de formação pessoal e comunitária.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Visão</h5>
+                <p class="card-text">
+                    Ser o clube de vôlei mais respeitado da região, reconhecido pela qualidade técnica e formação de campeões.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Valores</h5>
+                <p class="card-text">
+                    Disciplina, trabalho em equipe, respeito, excelência e paixão pelo vôlei são nossos valores fundamentais.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-lg-12">
+        <h2 class="mb-3">Por que fazer parte do nosso clube?</h2>
+        <ul class="list-group">
+            <li class="list-group-item">✓ Treinadores experientes e certificados</li>
+            <li class="list-group-item">✓ Infraestrutura moderna com quadras profissionais</li>
+            <li class="list-group-item">✓ Programas para todas as idades e níveis de experiência</li>
+            <li class="list-group-item">✓ Participação em campeonatos estaduais e nacionais</li>
+            <li class="list-group-item">✓ Comunidade engajada e ambiente acolhedor</li>
+        </ul>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-lg-12 text-center">
+        <a href="{% url 'about' %}" class="btn btn-primary btn-lg">Saiba Mais Sobre Nós</a>
+    </div>
+</div>
+{% endblock %}
